@@ -1,0 +1,11 @@
+{
+  "name": "NATIVE BREEDS FARMS LIMITED",
+  "short_name": "Native Breeds",
+  "description": "Kuku wa kienyeji, mayai na vifaranga",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#173b2a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
